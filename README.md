@@ -1,4 +1,4 @@
-# Node.js
+https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh# Node.js
 
 Node.js is an open-source, cross-platform JavaScript runtime environment.
 
